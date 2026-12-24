@@ -1,0 +1,9 @@
+{
+  "name": "ascii-portrait",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Animated ASCII Scene that loads directly from assets/",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
